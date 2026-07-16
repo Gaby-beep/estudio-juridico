@@ -35,17 +35,17 @@ export const values = [
 export const lawyers = [
   {
     id: 1,
-    name: 'Michelle Nicole Abecassis',
+    name: 'M A',
     title: 'Especialista en Derecho Civil y Familia',
     bio: 'Licenciada en Derecho — Universidad de Buenos Aires (UBA). Especialización en Derecho Civil y en Derecho de Familia. Amplia experiencia en asesoramiento legal integral.',
-    photo: '/equipo/michelle.jpg',
+    photo: null,
   },
   {
     id: 2,
-    name: 'Romina Cabrera',
+    name: 'R C',
     title: 'Especialista en Derecho Laboral',
     bio: 'Licenciada en Derecho — Universidad de Buenos Aires (UBA). Especialización en Derecho Laboral. Experta en derecho familiar y asesoría laboral empresarial.',
-    photo: '/equipo/romina.jpg',
+    photo: null,
   },
 ]
 
